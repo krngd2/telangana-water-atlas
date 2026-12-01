@@ -22,9 +22,9 @@
     "three": "^0.185.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.56.0",
+    "@playwright/test": "^1.65.1",
     "geotiff": "^3.0.5",
-    "vite": "^7.3.1"
+    "vite": "^8.4.0"
   },
   "description": "An educational atlas of Telangana terrain, water paths and irrigation systems.",
   "license": "MIT",
